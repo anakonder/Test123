@@ -1,0 +1,75 @@
+/* ROOt */
+/* Змінні текс */
+:root {
+  /* text color */
+  --white-text-cl: #ffffff;
+  --darck-blue-text-cl: #202846;
+  --black-text-cl: #000000;
+  /* bg clor */
+  --mud-green-bg-cl: #657572;
+  --darck-blue-bg-cl: #202846;
+  --lite-gray-bg-cl: rgba(234, 234, 235, 0.7);
+  --gray-bg-cl: rgba(193, 193, 195, 0.9);
+  /* indicator color */
+  --lite-green-ind-cl: #a5bb4f;
+  --green-ind-cl: #215023;
+  /* button color */
+  --darck-blue-bt-cl: #444765;
+}
+
+/* Загальні селектори */
+body {
+  background-color: var(--mud-green-bg-cl);
+}
+
+a,
+li {
+  color: var(--white-text-cl);  
+  text-decoration: none;
+  list-style: none;
+}
+
+/* Селектори секції header */
+
+.header {
+  background-color: var(--darck-blue-bg-cl);
+  width: 1920px;
+  height: 90px;
+  display: flex;
+}
+
+.header-logo {
+  display: flex;
+  align-items: center;
+  margin-left: 93px;
+}
+
+.header-nav {
+  padding: 0;  
+  display: flex;
+  align-items: center;
+  margin-left: 292px;
+  font-size: 24px;
+  line-height: 1.2;
+  
+}
+
+.header-nav-item {
+  margin-left: 30px;  
+  padding-right: 30px; 
+  /* width: 170px; */
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+  color: var(--white-text-cl);
+  border-right: 1px solid var(--white-text-cl);
+}   
+
+.header-nav-item-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
